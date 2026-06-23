@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+   <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <button type="button" class="btn btn-primary" id="topCenter">Top Center</button>
+    <button type="button" class="btn btn-warning" id="bottomLeft">Bottom Left</button>
+ <button type="button" class="btn btn-danger" id="bottomRight">Bottom Right</button>
+
+
+<div class="toast-container position-fixed top-0 start-50 translate-middle-x p-3">
+  <div id="topCenterToaster" class="toast align-items-center text-bg-primary border-0" role="alert" aria-live="assertive" aria-atomic="true">
+   <div class="d-flex">
+    <div class="toast-body">
+      Hello, world! This is a toast message.
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 start-0-x p-3">
+  <div id="bottomLeftToster" class="toast align-items-center text-bg-warning border-0" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="d-flex">
+    <div class="toast-body">
+      Hello, world! This is a toast message.
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0  p-3">
+  <div id="bottomRightToaster" class="toast align-items-center text-bg-danger border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+    <div class="toast-body">
+      Hello, world! This is a toast message.
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+  </div>
+</div>
+
+
+<script src="bootstrap/js/bootstrap.min.js"></script>
+<script>
+const topCenter = document.getElementById('topCenter')
+const topCenterToaster = document.getElementById('topCenterToaster')
+
+if (topCenter) {
+  const toastBootstrap = bootstrap.Toast.getOrCreateInstance(topCenterToaster)
+  topCenter.addEventListener('click', () => {
+    toastBootstrap.show()
+  })
+}
+</script>
+
+<script>
+const bottomLeft = document.getElementById('bottomLeft')
+const bottomLeftToster = document.getElementById('bottomLeftToster')
+
+if (bottomLeft) {
+  const toastBootstrap = bootstrap.Toast.getOrCreateInstance(bottomLeftToster)
+  bottomLeft.addEventListener('click', () => {
+    toastBootstrap.show()
+  })
+}
+</script>
+
+<script>
+const bottomRight = document.getElementById('bottomRight')
+const bottomRightToster = document.getElementById('bottomRightToaster')
+
+if (bottomRight) {
+  const toastBootstrap = bootstrap.Toast.getOrCreateInstance(bottomRightToster)
+ bottomRight.addEventListener('click', () => {
+    toastBootstrap.show()
+  })
+}
+</script>
+</body>
+</html>

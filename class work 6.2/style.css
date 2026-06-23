@@ -1,0 +1,25 @@
+.card{
+    height: 421.8px;
+}
+
+.card:hover .card-inner{
+     transform: rotateY(180deg);
+}
+.card .card-inner{
+             transition: transform 0.8s;
+            transform-style: preserve-3d;
+}
+.card .card-front,
+.card .card-back{
+    backface-visibility: hidden;
+}
+.card .card-back{
+    transform: rotateY(180deg);
+    background-color: #26c281;
+    
+}
+
+.custom-tooltip {
+  --bs-tooltip-bg: #07eeff; /* Your custom background color */
+  --bs-tooltip-color: #000000; /* Optional: text color */
+}
